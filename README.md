@@ -5,7 +5,7 @@ HookStore 是一个轻量级的 React 状态管理 hooks 库，支持精细化�
 现在我们来编写一个计数器 store
 
 ```typescript
-import { BaseStore } from '@ecom/hook-store';
+import { BaseStore } from '@pixel-starry/hook-store';
 
 class CountStore extends BaseStore {
   count = 0;
@@ -29,7 +29,7 @@ class CountStore extends BaseStore {
 ## 使用 store
 
 ```typescript
-import { StoreProvider, useStore } from '@ecom/hook-store';
+import { StoreProvider, useStore } from '@pixel-starry/hook-store';
 const Child = () => {
   const store = useStore(CountStore);
   return (
